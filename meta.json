@@ -1,14 +1,14 @@
 {
   "source": "api",
-  "fetchedAt": "2026-11-30T01:45:01.193Z",
+  "fetchedAt": "2026-12-07T01:37:42.091Z",
   "counts": {
-    "refrigerator": 5592,
+    "refrigerator": 5593,
     "kimchi-refrigerator": 4065,
     "air-purifier": 2339
   },
   "prevCounts": {
-    "refrigerator": 5583,
-    "kimchi-refrigerator": 4060,
+    "refrigerator": 5592,
+    "kimchi-refrigerator": 4065,
     "air-purifier": 2339
   }
 }
